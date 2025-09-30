@@ -32,4 +32,4 @@ alert("Your favorite things are : " + color +" "+ animal + " and " + food)
 
 var quote = prompt("please enter your favorite quote")
 var name = prompt("Enter your auther name ")
-alert("'" + quote + ".' " + "  - " + name) 
+alert("'" + quote + ".' " + "  - " + name)
